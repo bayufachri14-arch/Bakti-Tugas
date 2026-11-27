@@ -8,8 +8,8 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Buku Statitiska"
+  author: "Bayu"
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/Cover.png
